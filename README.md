@@ -18,7 +18,7 @@ EVOMON models amino acid interactions as turn-based battles, making protein chem
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/evomon.git
+git clone https://github.com/BradleyMorgan/evomon.git
 cd evomon
 
 # Install in development mode
@@ -105,6 +105,14 @@ EVOMON uses data from:
 - [AAindex](https://www.genome.jp/aaindex/) - Amino acid physiochemical property database
 - Kyte-Doolittle hydrophobicity scale
 - Standard biochemistry references (see `refs` command)
+
+## Author
+
+**Bradley Morgan** ([@BradleyMorgan](https://github.com/BradleyMorgan))
+
+## Acknowledgements
+
+Development assisted by [Claude](https://www.anthropic.com/claude) (Anthropic).
 
 ## License
 

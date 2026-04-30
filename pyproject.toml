@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
-    {name = "Bradley"}
+    {name = "Bradley Morgan", email = "bradley@auburn.edu"}
 ]
 keywords = [
     "amino acids",
@@ -47,9 +47,9 @@ dev = [
 evomon = "evomon.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/evomon"
-Repository = "https://github.com/YOUR_USERNAME/evomon"
-Issues = "https://github.com/YOUR_USERNAME/evomon/issues"
+Homepage = "https://github.com/BradleyMorgan/evomon"
+Repository = "https://github.com/BradleyMorgan/evomon"
+Issues = "https://github.com/BradleyMorgan/evomon/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
