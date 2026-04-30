@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evomon"
+version = "0.1.0"
+description = "Pokemon-style battles for amino acid interactions"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Bradley"}
+]
+keywords = [
+    "amino acids",
+    "protein chemistry",
+    "bioinformatics",
+    "educational",
+    "game",
+    "terminal",
+    "tui"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Games/Entertainment :: Turn Based Strategy",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[project.scripts]
+evomon = "evomon.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/evomon"
+Repository = "https://github.com/YOUR_USERNAME/evomon"
+Issues = "https://github.com/YOUR_USERNAME/evomon/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["evomon*"]
