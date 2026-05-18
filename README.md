@@ -4,6 +4,12 @@
 
 EVOMON models amino acid interactions as turn-based battles, making protein chemistry intuitive and engaging for learning and exploration. Each amino acid is represented as a "card" with stats derived from real physiochemical properties (AAindex database), and battles simulate the conformational negotiations that occur during protein folding.
 
+
+
+https://github.com/user-attachments/assets/4d223c92-6149-41ab-bc12-e65466749e35
+
+
+
 ## Features
 
 - **20 Amino Acid Cards** - Each with unique stats, types, abilities, and moves derived from biochemical data
